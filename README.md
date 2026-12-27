@@ -10,8 +10,8 @@ deterministic experiments, exhaustive telemetry, and resumable runs.
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch 2.6](https://img.shields.io/badge/PyTorch-2.6-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Flower](https://img.shields.io/badge/Federated_with-Flower-5B3FD3)](https://flower.ai/)
-[![GitHub stars](https://img.shields.io/github/stars/crAK1644/Federated-learning-with-psuedo-labeling?style=flat&color=yellow)](https://github.com/crAK1644/Federated-learning-with-psuedo-labeling/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/crAK1644/Federated-learning-with-psuedo-labeling?style=flat)](https://github.com/crAK1644/Federated-learning-with-psuedo-labeling/commits/main)
+[![GitHub stars](https://img.shields.io/github/stars/crAK1644/Federated-learning-with-pseudo-labeling?style=flat&color=yellow)](https://github.com/crAK1644/Federated-learning-with-pseudo-labeling/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/crAK1644/Federated-learning-with-pseudo-labeling?style=flat)](https://github.com/crAK1644/Federated-learning-with-pseudo-labeling/commits/main)
 
 [Quickstart](#quickstart) ·
 [Protocols](#four-protocols-one-framework) ·
@@ -71,7 +71,7 @@ known departure from the paper is made inspectable.
 the canonical paper profile.
 
 ```bash
-git clone https://github.com/crAK1644/Federated-learning-with-psuedo-labeling.git
+git clone https://github.com/crAK1644/Federated-learning-with-pseudo-labeling.git
 cd Federated-learning-with-psuedo-labeling
 uv sync
 ```
